@@ -6,7 +6,7 @@ const milestones = [
   {
     period: "2026 — Present",
     role: "Independent Creator & BCA Student",
-    desc: "Currently in my 1st year of college pursuing BCA, while actively building and launching real applications. Right now, my custom school software handles daily operations and automated WhatsApp billing for over 400 students.",
+    desc: "Currently in my 1st year of college pursuing BCA, while actively building and launching real applications. Right now, my custom school software handles daily operations and automated WhatsApp billing for over 500 students.",
   },
   {
     period: "2024 — 2025",

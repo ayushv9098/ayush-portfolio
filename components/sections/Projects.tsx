@@ -11,7 +11,7 @@ const projects = [
     title: "School Fee Management Suite",
     badge: "Production • Live in 2 Schools",
     isFlagship: true,
-    desc: "A full-scale automated fee management system running daily in 2 schools to streamline fee collections for 400+ students, issue instant digital invoices, and dispatch real-time WhatsApp payment receipts.",
+    desc: "A full-scale automated fee management system running daily in 2 schools to streamline fee collections for 500+ students, issue instant digital invoices, and dispatch real-time WhatsApp payment receipts.",
     tags: ["React", "Firebase", "Tailwind CSS", "WhatsApp Cloud API"],
     link: "https://school-fee-app.vercel.app",
     github: "https://github.com/ayushv9098",

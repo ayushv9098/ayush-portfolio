@@ -34,7 +34,7 @@ export default function About() {
            className="mt-12 sm:mt-20 flex flex-row items-center justify-center gap-6 sm:gap-20 text-center w-full max-w-2xl mx-auto"
         >
            <div className="flex-1">
-              <div className="text-3xl sm:text-5xl font-light text-white mb-2 sm:mb-3 tracking-tight">400+</div>
+              <div className="text-3xl sm:text-5xl font-light text-white mb-2 sm:mb-3 tracking-tight">500+</div>
               <div className="text-[9px] sm:text-xs font-mono uppercase tracking-widest text-neutral-500 leading-relaxed">Students rely on<br className="hidden sm:block"/> my systems daily</div>
            </div>
            
