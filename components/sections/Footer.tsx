@@ -41,7 +41,7 @@ export default function Footer() {
           <span>© {new Date().getFullYear()} Ayush Vishwakarma. All rights reserved.</span>
           <span className="hidden sm:inline opacity-30">•</span>
           <span className="inline-flex items-center gap-1.5">
-            <span>Founder of</span>
+            <span>Building at</span>
             <Link
               href="https://avinfra.vercel.app/"
               target="_blank"

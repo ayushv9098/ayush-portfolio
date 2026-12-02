@@ -28,20 +28,11 @@ export const metadata: Metadata = {
     title: "Ayush Vishwakarma | Full Stack & Android Architect",
     description: "Self-taught Full Stack & Android Architect crafting modern web applications, Android apps and futuristic digital experiences.",
     siteName: "Ayush Vishwakarma Portfolio",
-    images: [
-      {
-        url: "/ayush-profile.png",
-        width: 1200,
-        height: 630,
-        alt: "Ayush Vishwakarma",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ayush Vishwakarma | Full Stack & Android Architect",
     description: "Self-taught Full Stack & Android Architect crafting modern web applications, Android apps and futuristic digital experiences.",
-    images: ["/ayush-profile.png"],
     creator: "@ayushv9098",
   },
   icons: {
