@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Loader2, CheckCircle2, AlertCircle, Send, Mail, Copy, Check } from "lucide-react";
+import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
 
 const WEB3FORMS_ACCESS_KEY = "ff3a96b5-ad7f-4304-bec0-9ea6ccd31df8";
 const DIRECT_EMAIL = "ayushvishvakarma956@gmail.com";
@@ -11,62 +11,6 @@ export default function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errors, setErrors] = useState<{ name?: string; email?: string; message?: string; general?: string }>({});
-  const [copyState, setCopyState] = useState<"idle" | "copied" | "error">("idle");
-  const copyTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const isMountedRef = useRef(true);
-
-  useEffect(() => {
-    isMountedRef.current = true;
-    return () => {
-      isMountedRef.current = false;
-      if (copyTimeoutRef.current) {
-        clearTimeout(copyTimeoutRef.current);
-      }
-    };
-  }, []);
-
-  const handleCopyEmail = async () => {
-    if (copyTimeoutRef.current) {
-      clearTimeout(copyTimeoutRef.current);
-    }
-
-    let copied = false;
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(DIRECT_EMAIL);
-        copied = true;
-      }
-    } catch {
-      copied = false;
-    }
-
-    if (!copied) {
-      const previousFocus = document.activeElement as HTMLElement | null;
-      const field = document.createElement("textarea");
-      field.value = DIRECT_EMAIL;
-      field.setAttribute("readonly", "");
-      field.style.cssText = "position:fixed;inset-block-start:0;opacity:0";
-      document.body.append(field);
-      field.select();
-      try {
-        copied = document.execCommand("copy");
-      } catch {
-        copied = false;
-      } finally {
-        field.remove();
-        previousFocus?.focus({ preventScroll: true });
-      }
-    }
-
-    if (!isMountedRef.current) return;
-
-    setCopyState(copied ? "copied" : "error");
-    copyTimeoutRef.current = setTimeout(() => {
-      if (isMountedRef.current) {
-        setCopyState("idle");
-      }
-    }, 2000);
-  };
 
   const validate = () => {
     const newErrors: typeof errors = {};
@@ -136,56 +80,7 @@ export default function Contact() {
         </div>
 
         <div className="flex flex-col gap-6">
-
-          {/* Direct Email Option */}
-          <div className="bg-white/[0.03] border border-white/[0.08] rounded-2xl px-4 py-3 sm:px-6 sm:py-3.5 flex flex-wrap items-center justify-between gap-3">
-            <a
-              href={`mailto:${DIRECT_EMAIL}`}
-              className="inline-flex items-center gap-2.5 min-w-0 max-w-full text-neutral-300 hover:text-white transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-            >
-              <span className="w-8 h-8 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center shrink-0 text-neutral-300">
-                <Mail size={14} aria-hidden="true" />
-              </span>
-              <span className="min-w-0">
-                <span className="block text-[10px] font-mono uppercase tracking-wider text-neutral-400 leading-none mb-1">
-                  Direct Email
-                </span>
-                <span className="block truncate text-xs sm:text-sm font-mono text-white">
-                  {DIRECT_EMAIL}
-                </span>
-              </span>
-            </a>
-
-            <div className="flex items-center ml-auto shrink-0">
-              <button
-                type="button"
-                onClick={handleCopyEmail}
-                className="inline-flex items-center justify-center gap-1.5 min-h-[34px] px-3.5 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.08] hover:border-white/20 text-xs font-medium text-neutral-300 hover:text-white transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                {copyState === "copied" ? (
-                  <>
-                    <Check size={13} className="text-emerald-400" aria-hidden="true" />
-                    <span className="text-white">Copied</span>
-                  </>
-                ) : copyState === "error" ? (
-                  <span className="text-rose-400">Copy failed</span>
-                ) : (
-                  <>
-                    <Copy size={13} aria-hidden="true" />
-                    <span>Copy</span>
-                  </>
-                )}
-              </button>
-              <span role="status" className="sr-only">
-                {copyState === "copied"
-                  ? "Email copied to clipboard"
-                  : copyState === "error"
-                    ? "Unable to copy email address"
-                    : ""}
-              </span>
-            </div>
-          </div>
-
+          
           {/* Centered Wide Contact Form */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
