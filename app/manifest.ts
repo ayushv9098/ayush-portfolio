@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Ayush Vishwakarma Portfolio',
     short_name: 'Ayush Portfolio',
-    description: 'Self-taught Full Stack & Android Architect crafting modern web applications, Android apps and futuristic digital experiences.',
+    description: 'Self-taught Full Stack, Android & AI Architect building school ERP suites, offline-first POS, mobile apps, and production web software at AV Infra Tech.',
     start_url: '/',
     display: 'standalone',
     background_color: '#060608',

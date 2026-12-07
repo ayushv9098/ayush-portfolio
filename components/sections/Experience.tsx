@@ -22,7 +22,7 @@ const milestones = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="pt-8 sm:pt-12 pb-16 sm:pb-24 relative overflow-hidden">
+    <section id="experience" className="cv-section pt-8 sm:pt-12 pb-16 sm:pb-24 relative overflow-hidden">
       <div className="max-w-5xl mx-auto px-5 sm:px-10">
         
         {/* Minimal Sized Header */}

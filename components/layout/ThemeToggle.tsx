@@ -12,7 +12,6 @@ export default function ThemeToggle() {
     setMounted(true);
     const saved = localStorage.getItem("theme");
     if (saved === "light") {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setIsLight(true);
       document.documentElement.classList.add("light-mode");
     }

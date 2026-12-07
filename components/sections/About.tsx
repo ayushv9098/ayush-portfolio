@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section id="about" className="py-10 sm:py-16 relative border-t border-white/[0.06] overflow-hidden">
       {/* Ambient Luxury Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] sm:w-[800px] h-[600px] sm:h-[800px] bg-white/[0.015] rounded-full blur-[120px] sm:blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] sm:w-[800px] h-[600px] sm:h-[800px] bg-[radial-gradient(closest-side,rgba(255,255,255,0.025),transparent)] pointer-events-none -z-10" />
 
       <div className="section-container flex flex-col items-center justify-center text-center">
         

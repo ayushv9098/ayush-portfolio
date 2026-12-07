@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section className="pt-32 pb-4 sm:pt-40 sm:pb-6 lg:pt-48 lg:pb-8 relative overflow-hidden">
       {/* Ambient Luxury Spotlights */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-gradient-to-b from-white/[0.04] to-transparent rounded-full blur-[160px] pointer-events-none -z-10" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-[radial-gradient(closest-side,rgba(255,255,255,0.05),transparent)] pointer-events-none -z-10" />
 
       <div className="section-container relative z-10">
         <motion.div
@@ -24,7 +24,7 @@ export default function Hero() {
           {/* Typographic Headline with Inline Photo */}
           <h1 className="text-4xl sm:text-5xl lg:text-[4.25rem] font-bold tracking-tight text-white mb-6 sm:mb-8 leading-[1.2] sm:leading-[1.15] max-w-4xl mx-auto">
             Hello, I am{" "}
-            <span className="inline-block align-middle mx-2 sm:mx-3 w-14 sm:w-16 lg:w-[4.5rem] h-14 sm:h-16 lg:h-[4.5rem] rounded-full relative overflow-hidden bg-gradient-to-b from-white/[0.12] to-transparent backdrop-blur-[40px] border border-white/[0.15] shadow-[0_10px_30px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.3)] group cursor-pointer">
+            <span className="inline-block align-middle mx-2 sm:mx-3 w-14 sm:w-16 lg:w-[4.5rem] h-14 sm:h-16 lg:h-[4.5rem] rounded-full relative overflow-hidden bg-gradient-to-b from-white/[0.12] to-transparent border border-white/[0.15] shadow-[0_10px_30px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.3)] group cursor-pointer">
               <span className="absolute inset-[1.5px] rounded-full overflow-hidden bg-neutral-900">
                 <Image
                   src="/ayush-profile.png"

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon, InstagramIcon, TwitterIcon } from "@/components/icons/SocialIcons";
 
 export default function Footer() {
@@ -30,6 +30,12 @@ export default function Footer() {
       icon: <InstagramIcon size={18} />,
       hoverColor: "hover:text-[#f472b6]",
     },
+    {
+      name: "Email",
+      href: "mailto:ayushvishvakarma956@gmail.com",
+      icon: <Mail size={18} aria-hidden="true" />,
+      hoverColor: "hover:text-white",
+    },
   ];
 
   return (
@@ -56,18 +62,21 @@ export default function Footer() {
 
         {/* Right Side: Social Media Icons without outer circle */}
         <div className="flex items-center gap-5 sm:gap-6">
-          {socialLinks.map((social) => (
-            <Link
-              key={social.name}
-              href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={social.name}
-              className={`text-neutral-500 transition-all duration-200 hover:-translate-y-0.5 ${social.hoverColor}`}
-            >
-              {social.icon}
-            </Link>
-          ))}
+          {socialLinks.map((social) => {
+            const isExternal = social.href.startsWith("http");
+            return (
+              <Link
+                key={social.name}
+                href={social.href}
+                target={isExternal ? "_blank" : undefined}
+                rel={isExternal ? "noopener noreferrer" : undefined}
+                aria-label={social.name}
+                className={`text-neutral-500 transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white rounded-sm ${social.hoverColor}`}
+              >
+                {social.icon}
+              </Link>
+            );
+          })}
         </div>
 
       </div>

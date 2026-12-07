@@ -241,8 +241,8 @@ const skillCategories: SkillCategory[] = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 sm:py-28 relative border-t border-white/[0.06] overflow-clip">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/[0.015] rounded-full blur-[120px] pointer-events-none -z-10" />
+    <section id="skills" className="cv-section py-20 sm:py-28 relative border-t border-white/[0.06] overflow-clip">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[radial-gradient(closest-side,rgba(255,255,255,0.025),transparent)] pointer-events-none -z-10" />
 
       <div className="max-w-5xl mx-auto px-5 sm:px-10">
         {/* Normal Sized Header */}

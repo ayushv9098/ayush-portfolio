@@ -8,7 +8,7 @@ export const SOCIAL_CARD_SIZE = {
 } as const;
 
 export const SOCIAL_CARD_ALT =
-  "Ayush Vishwakarma — Full Stack & Android Architect";
+  "Ayush Vishwakarma — Full Stack, Android & AI Architect";
 
 let fontsCache:
   | Promise<
@@ -221,7 +221,7 @@ export async function createSocialCardImage() {
                 marginTop: "14px",
               }}
             >
-              Full Stack & Android Architect
+              Full Stack, Android & AI Architect
             </div>
             <div
               style={{
@@ -232,7 +232,7 @@ export async function createSocialCardImage() {
                 marginTop: "16px",
               }}
             >
-              Crafting modern web applications, Android apps & production digital systems.
+              Building ERP suites, offline-first POS, mobile apps & production AI systems.
             </div>
           </div>
 
@@ -255,7 +255,7 @@ export async function createSocialCardImage() {
                 letterSpacing: "0.04em",
               }}
             >
-              Next.js · TypeScript · Kotlin · Cloud
+              Next.js · Kotlin · Expo · Supabase · AI Agents
             </span>
             <span
               style={{
